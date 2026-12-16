@@ -1,5 +1,5 @@
 import React, { MouseEventHandler } from 'react';
-import styles from './radioutton.module.scss';
+import styles from './radiobutton.module.scss';
 import { IRadiobutton } from './Radiobutton.types';
 
 export const Radiobutton = (props: IRadiobutton) => {

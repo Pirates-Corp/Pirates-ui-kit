@@ -1,0 +1,36 @@
+// Shared input styling for Textbox and Datebox.
+// Each including file sets `$textbox-width` before calling the mixin.
+@mixin inputBox($type) {
+  .textboxContainer {
+    display: flex;
+    flex-direction: column;
+    margin-top: 0.5rem;
+    font-family: var(--font-family);
+
+    label {
+      display: inline-block;
+      font-size: 1.7rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    input[type='#{$type}'] {
+      box-sizing: border-box;
+      width: $textbox-width;
+      max-width: 100%;
+      height: 4rem;
+      padding: 0 1.2rem;
+      border: 1.2px solid #959292;
+      border-radius: 0.6rem;
+      font-size: 1.4rem;
+      font-family: var(--font-family);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+
+      &:focus {
+        border-color: #3185f9;
+        box-shadow: 0 0 0 3px rgba(49, 133, 249, 0.2);
+      }
+    }
+  }
+}

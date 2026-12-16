@@ -1,3 +1,21 @@
+## Documentation
+
+Component docs, with live examples and props tables, live in [docs/](docs/).
+They import the kit through the package name and sit outside `src/`, so they
+are never part of the library bundle. `.npmignore` also keeps them out of the
+published package.
+
+```sh
+npm run dev           # docs dev server with hot reload (same as npm run docs)
+npm run docs:build    # static site in dist-docs/
+npm run docs:preview  # serve the built site
+```
+
+To add an example, create `docs/src/examples/<component>/<Name>.tsx` with a
+default export and reference it from the component's page in
+`docs/src/pages/` with `<Example file="<component>/<Name>" title="..." />`.
+That one file is both the live preview and the code shown under it.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
